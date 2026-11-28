@@ -1,66 +1,71 @@
-# Hi there, I'm EilThorne 👋 你好！
+# EilThorne
 
-> **Linux Enthusiast / Linux 爱好者**
+> 此情可待成追忆，只是当时已惘然。
+> 
+> —— 李商隐《锦瑟》
 
----
+*Some feelings may be kept for remembrance, yet at the time one was already lost in bewilderment.*
 
-## 🌐 Language / 语言选择
-
-[![English](https://img.shields.io/badge/English-Click_to_view-blue?style=for-the-badge)](README.md#english-version)
-[![中文](https://img.shields.io/badge/中文-点击查看-red?style=for-the-badge)](README.md#中文版本)
-
----
-
-## English Version
-
-### 🔭 About Me
-
-- 🔧 **Linux Enthusiast**: Daily work with Linux servers, Shell scripting
-- 🐧 **Linux Enthusiast**: Exploring distros, CLI tools, server optimization
-- 🌱 **Currently Learning**: Advanced Shell
-- 💬 **Open to Discuss**: Linux tips, Shell scripts, ops war stories
-- ⚡ **Motto**: Keep It Simple, Automate Everything.
-
-### 🛠️ Tech Stack
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Shell Script](https://img.shields.io/badge/Shell_Script-121611?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-### 📫 Connect with Me
-
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/EilThorne)
-[![Bilibili](https://img.shields.io/badge/Bilibili-00A1D6?style=for-the-badge&logo=bilibili&logoColor=white)](https://space.bilibili.com/3546934490958435)
-
-- 🐦 **X (Twitter)**: [@EilThorne](https://x.com/EilThorne)
-- 📺 **Bilibili**: [My Bilibili](https://space.bilibili.com/3546934490958435)
+[中文](#中文) · [English](#english)
 
 ---
 
-## 中文版本
+## 中文
 
-### 🔭 关于我
+### 关于我
 
-- 🔧 **Linux 爱好者**：日常与 Linux 服务器、Shell 脚本打交道
-- 🐧 **Linux 爱好者**：折腾发行版、命令行工具、服务器优化
-- 🌱 **正在学习**：Shell 进阶
-- 💬 **欢迎交流**：Linux 使用技巧、Shell 脚本、运维踩坑经验
-- ⚡ **座右铭**：Keep It Simple, Automate Everything.
+一名学生，喜欢 Linux，也喜欢把桌面一点一点打磨成自己喜欢的样子。
 
-### 🛠️ 技术栈
+- **身份**：学生
+- **正在做**：编写自己的 Quickshell 配置
+- **日常**：折腾 Linux 发行版、命令行工具与 Shell 脚本
+- **正在尝试**：类原生系统与安卓 root
+- **喜欢的故事**：虐文与纯爱，爱那种意难平的余味
+- **梦想**：成为真正的极客
+- **欢迎交流**：Linux 使用心得、桌面美化、Quickshell / QML、安卓折腾
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Shell Script](https://img.shields.io/badge/Shell_Script-121611?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+### 近况
 
-### 📫 联系我
+最近在写自己的 [Quickshell](https://quickshell.org/) 配置：状态栏、通知、面板，
+一个个组件从零搭起。代码如流水，改了又改，也算是一种慢慢来的乐趣。
 
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/EilThorne)
-[![Bilibili](https://img.shields.io/badge/Bilibili-00A1D6?style=for-the-badge&logo=bilibili&logoColor=white)](https://space.bilibili.com/3546934490958435)
+### 技术栈
 
-- 🐦 **X (Twitter)**: [@EilThorne](https://x.com/EilThorne)
-- 📺 **哔哩哔哩**: [我的B站主页](https://space.bilibili.com/3546934490958435)
+Linux · Bash / Shell · Git · Quickshell (QML) · Android (root)
+
+### 联系我
+
+- **Telegram**：[@eilthorne](https://t.me/eilthorne)
+- **X**：[@EilThorne](https://x.com/EilThorne)
+- **哔哩哔哩**：[我的主页](https://space.bilibili.com/3546934490958435)
 
 ---
+
+## English
+
+### About Me
+
+A student who loves Linux, and who enjoys shaping a desktop bit by bit into something of one's own.
+
+- **Role**: Student
+- **Currently working on**: My own Quickshell configuration
+- **Daily**: Tinkering with Linux distros, CLI tools and shell scripts
+- **Exploring**: AOSP-like (near-stock) ROMs and Android root
+- **Favorite stories**: Tragic romance and pure love, the kind that lingers unresolved
+- **Dream**: To become a true geek
+- **Happy to chat about**: Linux tips, desktop ricing, Quickshell / QML, Android tinkering
+
+### Lately
+
+I'm writing my own [Quickshell](https://quickshell.org/) config: bar, notifications,
+panels, each widget built from scratch. Edit after edit, with no hurry at all.
+
+### Tech Stack
+
+Linux · Bash / Shell · Git · Quickshell (QML) · Android (root)
+
+### Contact
+
+- **Telegram**: [@eilthorne](https://t.me/eilthorne)
+- **X**: [@EilThorne](https://x.com/EilThorne)
+- **Bilibili**: [My space](https://space.bilibili.com/3546934490958435)
